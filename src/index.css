@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-mono: "Share Tech Mono", monospace;
+  --font-sleek: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    background-color: #050508;
+    color: #e0e0ff;
+    overflow: hidden;
+    font-family: var(--font-sleek);
+}
+
+/* Custom Neon Utilities */
+.neon-text-cyan {
+    text-shadow: 0 0 10px #0a84ff, 0 0 20px #0a84ff;
+}
+.neon-border-cyan {
+    box-shadow: 0 0 10px #06b6d4, inset 0 0 10px #06b6d4;
+}
+.neon-text-green {
+    text-shadow: 0 0 10px #39FF14, 0 0 20px #39FF14;
+}
+.neon-text-pink {
+    text-shadow: 0 0 10px #FF00FF, 0 0 20px #FF00FF;
+}
